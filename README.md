@@ -1,5 +1,10 @@
 # Auto State
 
+> [!IMPORTANT]
+> 🚚 **AutoState has moved.** It is now developed in the TrueMark public monorepo, at
+> [truemark/public/autostate](https://github.com/truemark/public/tree/main/autostate).
+> Open new issues and pull requests there.
+
 An AWS CDK project that automatically starts, stops, reboots and terminates resources through tags.
 
 ## Supported Resource Types
